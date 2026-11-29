@@ -26,7 +26,7 @@ This project is designed so you can build a real, installable APK **entirely in 
 
 ### 1. Create / open the GitHub repository
 
-- Repository name: `XiaoZhiControl`
+- Repository name: `XiaoZhiControl-V2`
 - Visibility: Public (recommended so Actions are free)
 - Owner: `Justinlee6636`
 
@@ -53,7 +53,7 @@ This project is designed so you can build a real, installable APK **entirely in 
 
 1. Open the finished workflow run.
 2. Scroll to the **Artifacts** section at the bottom.
-3. Download **XiaoZhiControl-debug**.
+3. Download **App-debug**.
 4. Unzip the downloaded file — inside you will find `app-debug.apk`.
 
 ### 5. Install on your phone
